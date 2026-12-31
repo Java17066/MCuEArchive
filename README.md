@@ -10,7 +10,10 @@ If you just clicked here by a random chance this is a repository about a cuphead
 
 Which is one of my cuphead engines called My Cuphead Engine (MCuE)
 
-Okay Bai.
+Project is going to sometimes get delayed or sometimes just gets on break randomly.
+
+My Mental Health Is getting worse.
+So expect not so frequent updates from it.
 
 
 
@@ -40,7 +43,7 @@ Space - Continue/Play
 
 C - Open/Close Card  menu (Weapon selector)
 
-# In equip menu 
+# Equip menu 
 
 Equip Menu is Temporarily disabled in v0.51 Beta
 
