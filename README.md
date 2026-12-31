@@ -40,7 +40,10 @@ Space - Continue/Play
 
 C - Open/Close Card  menu (Weapon selector)
 
-# In equip menu
+# In equip menu 
+
+Equip Menu is Temporarily disabled in v0.51 Beta
+
 Z - equip/open page 2
 
 X - go back
