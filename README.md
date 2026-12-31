@@ -11,3 +11,51 @@ If you just clicked here by a random chance this is a repository about a cuphead
 Which is one of my cuphead engines called My Cuphead Engine (MCuE)
 
 Okay Bai.
+
+
+
+
+
+
+# Instructions and Descriptions:
+# Gameplay
+W - Dash
+
+Left and right - Walk and run
+
+E - Shoot
+
+R - Aim
+
+Q - EX/Super
+
+1 - Change weapon (Toggles  between 1 and 0)
+
+2 - Pause Menu (Options are not implemented)
+
+HP is now implemented.
+
+# Title/Menu Screen
+Space - Continue/Play
+
+C - Open/Close Card  menu (Weapon selector)
+
+# In equip menu
+Z - equip/open page 2
+
+X - go back
+
+V - Remove weapon/super on selection (weapon 1 not removable and you can set it back)
+
+
+If weapon 2 is removed, switching weapons is disabled (even if you have three weapons while modding)
+
+(Whenever if keybinds menu is added to public, you can't rebind the keys in the equip menu anyway, since it's hardcoded to do that)
+
+
+# Known bugs
+-dashing while shooting cuts off dashing for some reason (fixed)
+
+-using no super and using ex lets you continue using it because it's missing one block, let me repeat, ONE BLOCK (Fixed ofc)
+
+-walking while using the super the velocity keeps going (not fixed YET bc it's lowk funny and im lazy)
